@@ -1,0 +1,88 @@
+import '../models/community_model.dart';
+
+class DummyCommunities {
+  DummyCommunities._();
+
+  static const items = <CommunityModel>[
+    CommunityModel(
+      id: 'com1',
+      name: 'AI & Deep Learning',
+      description: 'Papers, architectures, and debates on the frontier of machine learning.',
+      coverUrl: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485',
+      field: 'AI',
+      members: 284000,
+      postsToday: 412,
+      joined: true,
+    ),
+    CommunityModel(
+      id: 'com2',
+      name: 'Quantum Computing',
+      description: 'Qubits, error correction, and the road to fault tolerance.',
+      coverUrl: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb',
+      field: 'Quantum',
+      members: 96500,
+      postsToday: 88,
+      joined: true,
+    ),
+    CommunityModel(
+      id: 'com3',
+      name: 'Biology & Genomics',
+      description: 'CRISPR, synthetic biology, and the future of medicine.',
+      coverUrl: 'https://images.unsplash.com/photo-1583912267550-d44c9caa8bf2',
+      field: 'Biology',
+      members: 152000,
+      postsToday: 205,
+      joined: false,
+    ),
+    CommunityModel(
+      id: 'com4',
+      name: 'Physics',
+      description: 'From particle physics to cosmology.',
+      coverUrl: 'https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa',
+      field: 'Physics',
+      members: 138000,
+      postsToday: 156,
+      joined: false,
+    ),
+    CommunityModel(
+      id: 'com5',
+      name: 'Machine Learning Research',
+      description: 'Deep dives into new papers and reproducibility.',
+      coverUrl: 'https://images.unsplash.com/photo-1555255707-c07966088b7b',
+      field: 'AI',
+      members: 201000,
+      postsToday: 340,
+      joined: true,
+    ),
+    CommunityModel(
+      id: 'com6',
+      name: 'Robotics',
+      description: 'Locomotion, manipulation, and embodied intelligence.',
+      coverUrl: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e',
+      field: 'Robotics',
+      members: 71000,
+      postsToday: 64,
+      joined: false,
+    ),
+    CommunityModel(
+      id: 'com7',
+      name: 'Space & Astronomy',
+      description: 'Exoplanets, telescopes, and the search for life.',
+      coverUrl: 'https://images.unsplash.com/photo-1462331940025-496dfbfc7564',
+      field: 'Space',
+      members: 189000,
+      postsToday: 122,
+      joined: false,
+    ),
+    CommunityModel(
+      id: 'com8',
+      name: 'Medicine & Health Sciences',
+      description: 'Clinical research, drug discovery, and public health.',
+      coverUrl: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d',
+      field: 'Medicine',
+      members: 164000,
+      postsToday: 198,
+      joined: false,
+    ),
+  ];
+}

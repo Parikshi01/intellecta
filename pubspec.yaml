@@ -1,0 +1,48 @@
+name: intellecta
+description: "Intellecta — The Social Network for Ideas. AI-powered social platform for researchers, scientists, engineers and innovators."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  hooks_riverpod: ^2.5.1
+  flutter_hooks: ^0.20.5
+
+  # Routing
+  go_router: ^14.2.7
+
+  # Design / Typography
+  google_fonts: ^6.2.1
+  material_symbols_icons: ^4.2719.3
+
+  # Animation
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  animations: ^2.0.11
+
+  # Images
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+
+  # Responsive
+  responsive_framework: ^1.5.1
+
+  # Utils
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
